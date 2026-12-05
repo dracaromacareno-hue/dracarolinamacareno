@@ -2444,7 +2444,7 @@ export const blogPosts: BlogPost[] = [
 <p>Es la pregunta clave, y la respuesta honesta es que depende de ti. Te lo resumo:</p>
 <ul>
 <li><strong>Sobredentadura (removible):</strong> más económica, muy fácil de limpiar (la retiras y limpias con cepillo de cerdas duras) y es estable mientras la usas. Ideal si buscas una gran mejora frente a tu dentadura actual con una inversión inferior a la prótesis fija. Un detalle honesto que debes conocer: sus <strong>ajustes internos (los aditamentos que la sujetan) se desgastan con el uso y hay que cambiarlos cada 10 meses aproximadamente</strong>. Es un mantenimiento sencillo y de bajo costo, pero hay que tenerlo en cuenta.</li>
-<li><strong>Prótesis fija atornillada tipo <a href="/all-on-4-medellin">All-on-4</a>:</strong> no se quita, la maneja solo el especialista y se siente lo más parecido a tus dientes naturales. Tiene un costo mayor (entre $10.000 y $20.000 USD por arcada, dependiendo de la prótesis, si es acrílica o con coronas en zirconio) y es la opción cuando quieres olvidarte de que llevas una prótesis. A diferencia de la sobredentadura, <strong>no requiere cambiar aditamentos periódicamente</strong>.</li>
+<li><strong>Prótesis fija atornillada tipo <a href="/all-on-4-medellin">All-on-4</a>:</strong> no se quita, la maneja solo el especialista y se siente lo más parecido a tus dientes naturales. Tiene un costo mayor (desde $10.000 USD por arcada con prótesis acrílica y desde $13.000 con zirconio) y es la opción cuando quieres olvidarte de que llevas una prótesis. A diferencia de la sobredentadura, <strong>no requiere cambiar aditamentos periódicamente</strong>.</li>
 </ul>
 <p>Si quieres profundizar en esa comparación, escribí una guía dedicada sobre <a href="/blog/implante-vs-protesis-removible">implante fijo frente a prótesis removible</a> y otra sobre la <a href="/blog/protesis-fija-atornillada">prótesis fija atornillada</a>.</p>
 
@@ -2487,7 +2487,7 @@ export const blogPosts: BlogPost[] = [
 <p>That is the key question, and the honest answer is that it depends on you. Here is the summary:</p>
 <ul>
 <li><strong>Overdenture (removable):</strong> more affordable, very easy to clean (you take it out and clean it with a hard-bristle brush) and stable while you wear it. Ideal if you want a big improvement over your current denture with a lower investment than a fixed prosthesis. One honest detail you should know: its <strong>internal attachments (the parts that hold it in place) wear down with use and need to be replaced roughly every 10 months</strong>. It is a simple, low-cost maintenance, but worth keeping in mind.</li>
-<li><strong>Fixed screw-retained <a href="/en/all-on-4-medellin">All-on-4</a> prosthesis:</strong> it does not come out, only the specialist handles it and it feels the closest to your natural teeth. It costs more ($10,000 to $20,000 USD per arch, depending on the prosthesis, whether acrylic or with zirconia crowns) and is the option when you want to forget you are wearing a prosthesis at all. Unlike the overdenture, <strong>it does not require replacing attachments periodically</strong>.</li>
+<li><strong>Fixed screw-retained <a href="/en/all-on-4-medellin">All-on-4</a> prosthesis:</strong> it does not come out, only the specialist handles it and it feels the closest to your natural teeth. It costs more (from $10,000 USD per arch with an acrylic prosthesis and from $13,000 with zirconia) and is the option when you want to forget you are wearing a prosthesis at all. Unlike the overdenture, <strong>it does not require replacing attachments periodically</strong>.</li>
 </ul>
 <p>If you want to dig deeper into that comparison, I wrote a dedicated guide on <a href="/en/blog/implante-vs-protesis-removible">fixed implant versus removable prosthesis</a> and another on the <a href="/en/blog/protesis-fija-atornillada">fixed screw-retained prosthesis</a>.</p>
 
@@ -3897,7 +3897,7 @@ export const blogPosts: BlogPost[] = [
     faqs: [
       {
         question: '¿Cuánto cuesta el All-on-4 en Medellín?',
-        answer: 'El All-on-4 por arcada en Medellín cuesta entre $10.000 y $20.000 USD según el material de la prótesis definitiva (acrílico de alta resistencia o zirconio). El precio incluye los 4 implantes de titanio, la cirugía, la planificación digital 3D y la prótesis fija provisional el mismo día. Es aproximadamente 40-60% menos que en Estados Unidos, con las mismas marcas (Straumann, Neodent) y protocolos.',
+        answer: 'El All-on-4 por arcada en Medellín cuesta desde $10.000 USD con prótesis definitiva en acrílico de alta resistencia y desde $13.000 en zirconio. El precio incluye los 4 implantes de titanio, la cirugía, la planificación digital 3D y la prótesis fija provisional el mismo día. Es aproximadamente 40-60% menos que en Estados Unidos, con las mismas marcas (Straumann, Neodent) y protocolos.',
       },
       {
         question: '¿De verdad puedo tener dientes fijos en un solo día con All-on-4?',
@@ -5230,8 +5230,8 @@ export const blogPosts: BlogPost[] = [
     seoTitleEn: 'Dental Implant Cost in Colombia vs USA: What Is Included?',
     seoDescriptionEn:
       'Two quotes for the same implant can differ by thousands and both be honest. I explain what changes the total and what each quote actually covers.',
-    excerpt: 'Precios oficiales 2026 de implantes en Colombia: unitario ($1.500-$2.100), All-on-4 ($12K-$20K), All-on-6, cigomáticos. Comparativa vs USA por Dra. Macareno (17 años especialista).',
-    excerptEn: 'Official 2026 prices for dental implants in Colombia: single ($1,500-$2,100), All-on-4 ($12K-$20K), All-on-6, zygomatic. USA comparison by Dr. Macareno (17 yrs specialist).',
+    excerpt: 'Precios oficiales 2026 de implantes en Colombia: unitario ($1.500-$2.100), All-on-4 (desde $10K), All-on-6, cigomáticos. Comparativa vs USA por Dra. Macareno (17 años especialista).',
+    excerptEn: 'Official 2026 prices for dental implants in Colombia: single ($1,500-$2,100), All-on-4 (from $10K), All-on-6, zygomatic. USA comparison by Dr. Macareno (17 yrs specialist).',
     category: 'Costos',
     categoryEn: 'Costs',
     readTime: 7,
@@ -5245,7 +5245,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         question: '¿Cuánto cuesta un All-on-4 en Colombia?',
-        answer: 'El All-on-4 por arcada en Colombia cuesta entre $10.000 y $20.000 USD en 2026, según el material de la prótesis definitiva (acrílico desde $10.000 y zirconio desde $13.000). Incluye los 4 implantes de titanio, la cirugía, planificación digital y la prótesis fija. Es aproximadamente 65% menos que en Estados Unidos, donde el mismo procedimiento cuesta $25.000–$35.000.',
+        answer: 'El All-on-4 por arcada en Colombia cuesta desde $10.000 USD en 2026, según el material de la prótesis definitiva (acrílico desde $10.000 y zirconio desde $13.000). Incluye los 4 implantes de titanio, la cirugía, planificación digital y la prótesis fija. Es aproximadamente 65% menos que en Estados Unidos, donde el mismo procedimiento cuesta $25.000–$35.000.',
       },
       {
         question: '¿Por qué los implantes son más baratos en Colombia que en USA?',
@@ -5301,7 +5301,7 @@ export const blogPosts: BlogPost[] = [
 <ul>
 <li><strong>Implante unitario completo</strong> (implante + pilar + corona definitiva): USD $1,500 – $2,100. El caso estándar son COP $6.000.000, o sea COP $3.000.000 el implante y COP $3.000.000 la corona de zirconio sobre implante.</li>
 <li><strong>Sobredentadura sobre 2 implantes</strong> (prótesis removible estabilizada sobre implantes): USD $4,000 – $5,500</li>
-<li><strong>All-on-4 por arcada</strong> (4 implantes + prótesis fija atornillada): desde USD $10,000 con prótesis definitiva híbrida en acrílico y desde $13,000 en zirconio, hasta unos $16,000 en la opción más alta, que es estructura en titanio con coronas individuales.</li>
+<li><strong>All-on-4 por arcada</strong> (4 implantes + prótesis fija atornillada): desde USD $10,000 con prótesis definitiva híbrida en acrílico y desde $13,000 en zirconio. La opción más alta es estructura en titanio con coronas individuales.</li>
 <li><strong>All-on-6 por arcada</strong> (6 implantes + prótesis fija): desde USD $14,000. Sube respecto al All-on-4 porque seis implantes suelen implicar más regeneración ósea y más aditamentos, en la prótesis temporal y en la definitiva.</li>
 <li><strong>Implantes cigomáticos</strong> con prótesis fija de zirconio: USD $16,000 – $25,000</li>
 <li><strong>Corona de zirconio</strong> (por diente, laboratorio premium): desde USD $700</li>
@@ -5340,7 +5340,7 @@ export const blogPosts: BlogPost[] = [
 <ul>
 <li><strong>Complete single implant</strong> (implant + abutment + definitive crown): USD $1,500 to $2,100. The standard case is COP $6,000,000, that is COP $3,000,000 for the implant and COP $3,000,000 for the zirconia crown on the implant.</li>
 <li><strong>Overdenture on 2 implants</strong> (removable prosthesis stabilized on implants): USD $4,000 to $5,500</li>
-<li><strong>All-on-4 per arch</strong> (4 implants + fixed screw-retained prosthesis): from USD $10,000 with a definitive hybrid acrylic prosthesis and from $13,000 in zirconia, up to about $16,000 for the top option, a titanium framework with individual crowns.</li>
+<li><strong>All-on-4 per arch</strong> (4 implants + fixed screw-retained prosthesis): from USD $10,000 with a definitive hybrid acrylic prosthesis and from $13,000 in zirconia. The top option is a titanium framework with individual crowns.</li>
 <li><strong>All-on-6 per arch</strong> (6 implants + fixed prosthesis): from USD $14,000. It costs more than All-on-4 because six implants usually mean more bone grafting and more abutments and components, for both the temporary and the definitive prosthesis.</li>
 <li><strong>Zygomatic implants</strong> with fixed zirconia prosthesis: USD $16,000 to $25,000</li>
 <li><strong>Zirconia crown</strong> (per tooth, premium laboratory): from USD $700</li>
@@ -5606,7 +5606,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'all-on-4-colombia-vs-usa-guia-2025',
-    seoDescription: 'Comparativa All-on-4 USA ($25K-$50K) vs Medellín ($12K-$16K). Mismas marcas y protocolos, hasta 65% de ahorro. Casos verificados y garantía oficial.',
+    seoDescription: 'Comparativa All-on-4 USA ($25K-$50K) vs Medellín (desde $10K). Mismas marcas y protocolos, hasta 65% de ahorro. Casos verificados y garantía oficial.',
     // ─────────────────────────────────────────────────────────────────────
     // 🔬 10-sep-2026 · EXPERIMENTO DE CTR
     // Línea base GSC, 28 días al 8-sep: /en 351 impresiones, 1 clic, 0,28 %.
@@ -5621,8 +5621,8 @@ export const blogPosts: BlogPost[] = [
     seoDescriptionEn: 'Comparing All-on-4 quotes by price alone hides the part that decides the result. I explain what I look at before choosing implants for a full arch.',
     title: 'All-on-4 Colombia vs USA: Comparación de Precios 2026',
     titleEn: 'All-on-4 Colombia vs USA: 2026 Cost Comparison',
-    excerpt: 'Comparativa All-on-4 USA ($25K-$50K) vs Medellín ($12K-$16K USD). Mismas marcas, mismos protocolos, hasta 65% de ahorro. Casos verificados, garantía oficial. Guía 2026.',
-    excerptEn: 'All-on-4 comparison: USA ($25K-$50K) vs Medellín ($12K-$16K USD). Same brands, same protocols, up to 65% savings. Verified cases, official warranty. 2026 guide.',
+    excerpt: 'Comparativa All-on-4 USA ($25K-$50K) vs Medellín (desde $10K USD). Mismas marcas, mismos protocolos, hasta 65% de ahorro. Casos verificados, garantía oficial. Guía 2026.',
+    excerptEn: 'All-on-4 comparison: USA ($25K-$50K) vs Medellín (from $10K USD). Same brands, same protocols, up to 65% savings. Verified cases, official warranty. 2026 guide.',
     category: 'Costos',
     categoryEn: 'Costs',
     readTime: 12,
@@ -5643,7 +5643,7 @@ export const blogPosts: BlogPost[] = [
     faqs: [
       {
         question: '¿Cuánto cuesta el All-on-4 en Colombia frente a Estados Unidos en 2026?',
-        answer: 'El All-on-4 en Colombia cuesta entre $10.000 y $20.000 USD por arcada en 2026, mientras que en Estados Unidos va de $25.000 a $50.000 por arcada. Eso representa un ahorro cercano al 65%. Los dos países usan las mismas marcas de implantes (Straumann, Neodent) y protocolos quirúrgicos similares. La diferencia es el costo operativo: las clínicas en Medellín tienen gastos fijos menores y los honorarios profesionales están calibrados al mercado local.',
+        answer: 'El All-on-4 en Colombia cuesta desde $10.000 USD por arcada en 2026 con prótesis en acrílico y desde $13.000 en zirconio, mientras que en Estados Unidos va de $25.000 a $50.000 por arcada. Eso representa un ahorro cercano al 65%. Los dos países usan las mismas marcas de implantes (Straumann, Neodent) y protocolos quirúrgicos similares. La diferencia es el costo operativo: las clínicas en Medellín tienen gastos fijos menores y los honorarios profesionales están calibrados al mercado local.',
       },
       {
         question: '¿Es seguro hacerse el All-on-4 en Colombia?',
@@ -5688,7 +5688,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>Si has investigado el costo de un All-on-4 en Estados Unidos, probablemente ya recibiste presupuestos entre <strong>$25.000 y $50.000 USD por una sola arcada</strong>. Si necesitas rehabilitación de boca completa (4 implantes superiores + 4 inferiores con prótesis de zirconio), la inversión sube a <strong>$70.000–$90.000 USD</strong>. Para muchos pacientes, incluso aquellos con cobertura dental privada, ese precio convierte una solución médicamente necesaria en un lujo inalcanzable.</p>
 
-<p>Mientras tanto, en mi consultorio en El Poblado, Medellín, atiendo cada mes pacientes de Estados Unidos, Canadá, Puerto Rico, Panamá y España que reciben exactamente el mismo tratamiento, con las mismas marcas de implantes, los mismos protocolos quirúrgicos y la misma planificación digital 3D, por <strong>$10.000 a $20.000 USD por arcada</strong>.</p>
+<p>Mientras tanto, en mi consultorio en El Poblado, Medellín, atiendo cada mes pacientes de Estados Unidos, Canadá, Puerto Rico, Panamá y España que reciben exactamente el mismo tratamiento, con las mismas marcas de implantes, los mismos protocolos quirúrgicos y la misma planificación digital 3D, desde <strong>$10.000 USD por arcada en acrílico y desde $13.000 en zirconio</strong>.</p>
 
 <p>Si llegas desde Estados Unidos, empieza por mi guía de <a href="/dental-implants-for-us-patients">implantes dentales en Colombia para pacientes de EE.UU.</a> Y si escribes desde Puerto Rico o Panamá, tengo páginas dedicadas de <a href="/turismo-dental-puerto-rico">turismo dental en Colombia para Puerto Rico</a> y de <a href="/turismo-dental-panama">turismo dental en Colombia para Panamá</a>.</p>
 
@@ -5706,16 +5706,16 @@ export const blogPosts: BlogPost[] = [
 
 <p>Los tres resuelven el mismo problema, una arcada completa y fija, pero no son intercambiables ni cuestan lo mismo. <strong>Cuál te corresponde a ti no lo decide tu presupuesto: lo decide tu hueso.</strong></p>
 
-<h2>Comparativa de precios: USA vs Medellín, Colombia (2025)</h2>
+<h2>Comparativa de precios: USA vs Medellín, Colombia</h2>
 
 <p>Los rangos siguientes son precios reales del mercado al momento de publicación. En Estados Unidos los datos provienen de promedios reportados por <em>American Academy of Implant Dentistry</em> y clínicas privadas en Florida, Texas, California y Nueva York. En Medellín los datos corresponden a precios reales de mi consulta y de otras prácticas equivalentes en El Poblado.</p>
 
 <ul>
 <li><strong>All-on-4 estándar (4 implantes en titanio + prótesis acrílica reforzada):</strong>
-  <br>USA: $25.000–$35.000 USD por arcada · <strong>Medellín: $10.000–$14.000 USD</strong>
+  <br>USA: $25.000–$35.000 USD por arcada · <strong>Medellín: desde $10.000 USD</strong>
 </li>
 <li><strong>All-on-4 premium (4 implantes titanio + prótesis de zirconia monolítica):</strong>
-  <br>USA: $35.000–$50.000 USD por arcada · <strong>Medellín: $14.000–$16.000 USD</strong>
+  <br>USA: $35.000–$50.000 USD por arcada · <strong>Medellín: desde $13.000 USD</strong>
 </li>
 <li><strong>All-on-6 (6 implantes para mayor distribución de carga):</strong>
   <br>USA: $40.000–$60.000 USD por arcada · <strong>Medellín: $14.000–$18.000 USD</strong>
@@ -5864,7 +5864,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>If you've researched All-on-4 prices in the United States, you've likely received quotes ranging from <strong>$25,000 to $50,000 USD per arch</strong>. Full-mouth rehabilitation (4 upper + 4 lower implants with zirconia prosthesis) in the US: <strong>$70,000–$90,000 USD</strong>. For many patients, this transforms a medically necessary solution into an unattainable luxury.</p>
 
-<p>Meanwhile, in my practice in El Poblado, Medellín, I treat patients every month from the United States, Canada, Puerto Rico, Panama and Spain who receive exactly the same treatment, with the same implant brands, surgical protocols and 3D digital planning, for <strong>$10,000–$20,000 USD per arch</strong>.</p>
+<p>Meanwhile, in my practice in El Poblado, Medellín, I treat patients every month from the United States, Canada, Puerto Rico, Panama and Spain who receive exactly the same treatment, with the same implant brands, surgical protocols and 3D digital planning, from <strong>$10,000 USD per arch in acrylic and from $13,000 in zirconia</strong>.</p>
 
 <p>If you're coming from the United States, start with my guide to <a href="/en/dental-implants-for-us-patients">dental implants in Colombia for US patients</a>.</p>
 
@@ -5880,11 +5880,11 @@ export const blogPosts: BlogPost[] = [
 
 <p>All three solve the same problem, a fixed full arch, but they are not interchangeable and they do not cost the same. <strong>Which one applies to you is not decided by your budget: it is decided by your bone.</strong></p>
 
-<h2>USA vs Medellín price comparison (2025)</h2>
+<h2>USA vs Medellín price comparison</h2>
 
 <ul>
-<li><strong>Standard All-on-4 (4 titanium implants + reinforced acrylic):</strong> USA $25,000–$35,000 · <strong>Medellín $10,000–$14,000</strong></li>
-<li><strong>Premium All-on-4 (4 titanium implants + monolithic zirconia):</strong> USA $35,000–$50,000 · <strong>Medellín $14,000–$16,000</strong></li>
+<li><strong>Standard All-on-4 (4 titanium implants + reinforced acrylic):</strong> USA $25,000–$35,000 · <strong>Medellín from $10,000</strong></li>
+<li><strong>Premium All-on-4 (4 titanium implants + monolithic zirconia):</strong> USA $35,000–$50,000 · <strong>Medellín from $13,000</strong></li>
 <li><strong>All-on-6 (6 implants for greater load distribution):</strong> USA $40,000–$60,000 · <strong>Medellín $14,000–$18,000</strong></li>
 <li><strong>Zygomatic implants (severe bone atrophy):</strong> USA $50,000–$80,000 · <strong>Medellín $16,000–$25,000</strong></li>
 <li><strong>Full mouth (both arches, 4 upper + 4 lower implants + zirconia prosthesis):</strong> USA $70,000–$90,000 · <strong>Medellín $24,000–$28,000</strong></li>

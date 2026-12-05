@@ -25,7 +25,7 @@ const PATH = '/turismo-dental-puerto-rico';
  *
  * Angle (see docs/marketing/plan-contenido-geo-diaspora-3meses-jul2026.md):
  * Puerto Rico pays US-territory prices. All-on-4 runs $20K-$32K there vs
- * $12K-$20K in Medellín (per lib/pricing.ts). The gap is real, so the hook is
+ * from $10K in Medellín (per lib/pricing.ts). The gap is real, so the hook is
  * SAVINGS + same language + the Medellín experience. Boricuas already travel
  * for care and speak Spanish natively, so the friction is lower than for a US
  * anglophone patient.

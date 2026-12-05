@@ -144,7 +144,7 @@ export default async function AllOn4Medellin({
     {
       procedure: 'All-on-4',
       usa: '$25,000 – $35,000',
-      col: '$10,000 – $20,000',
+      col: isEs ? 'desde $10.000' : 'from $10,000',
       save: isEs ? 'Ahorra ~65%' : 'Save ~65%',
     },
     {

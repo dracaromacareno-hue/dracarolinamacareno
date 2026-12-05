@@ -22,7 +22,7 @@ const PATH = '/turismo-dental-panama';
  *
  * Angle (see docs/marketing/plan-contenido-geo-diaspora-3meses-jul2026.md):
  * Panama pricing is NOW essentially level with Colombia (All-on-4 $14K-$22K in
- * Panama vs $12K-$20K in Medellín, per lib/pricing.ts). So this page does NOT
+ * Panama vs from $10K in Medellín, per lib/pricing.ts). So this page does NOT
  * lead with savings and deliberately omits the SavingsCalculator, showing a
  * near-flat comparison would undercut the message. Instead the hook is
  * QUALITY and SPECIALIZATION: a dedicated oral rehabilitation specialist,

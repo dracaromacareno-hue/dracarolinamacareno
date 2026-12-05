@@ -117,7 +117,7 @@ export default async function DentalTourismColombia({
     {
       procedure: 'All-on-4 / All-on-6',
       usa: '$25,000 – $35,000',
-      col: '$10,000 – $20,000',
+      col: isEs ? 'desde $10.000' : 'from $10,000',
       save: isEs ? 'Ahorra ~65%' : 'Save ~65%',
     },
     {
