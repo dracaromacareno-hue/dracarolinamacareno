@@ -149,6 +149,9 @@ export const PROCEDURES: Procedure[] = [
     // de la cicatrización y la definitiva. Quien cotiza $6.000 casi nunca
     // incluye injerto ni elevación de seno: por eso el rango tiene que ir
     // SIEMPRE acompañado de qué cubre, o el paciente compara peras con manzanas.
+    // 4-dic-2026: la dueña confirmó «desde 10.000 acrílico / desde 13.000 zirconio».
+    // La calculadora mostraba «$10,000–$16,000»: se muestra solo el piso, con «Desde».
+    medellinDesde: true,
     prices: {
       medellin: { min: 10000, max: 16000 },
       usa: { min: 25000, max: 35000 },
