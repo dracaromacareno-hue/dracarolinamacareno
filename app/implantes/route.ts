@@ -149,6 +149,50 @@ export async function GET() {
 })();</script>`;
   html = html.includes('</body>') ? html.replace('</body>', `${AVISO_COOKIES}</body>`) : html + AVISO_COOKIES;
 
+  // 13-dic-2026, pedido de la Dra.: el formulario sube justo debajo de la portada.
+  // Por qué: de los tratamientos de Google Implantes, los más grandes entraron por este
+  // formulario ($62M, $35M presupuestados del All-on-4, $21M, $12,6M) y no por WhatsApp
+  // (sección 12 de la auditoría de campañas del 10-dic, en la bóveda). Estaba al final,
+  // después del pie de página, y solo el 21 % de las visitas llega al final.
+  // Se mueve con JavaScript DESPUÉS de que Nuxt hidrata, moviendo el mismo nodo: así Vue
+  // conserva sus referencias y el formulario sigue enviando igual. Moverlo en el HTML del
+  // servidor rompería la hidratación. Las 10 preguntas no se tocan: las de inversión y de
+  // tiempo de decisión son las que filtran. WhatsApp sigue igual (botón principal y fijo).
+  // Además, bajo el botón de la portada, un enlace «o déjanos tus datos» que baja al formulario.
+  const FORMULARIO_ARRIBA = `<style>
+  #formulario-arriba{background:#f7f3ec;padding:44px 20px 36px;}
+  #formulario-arriba .fa-wrap{max-width:640px;margin:0 auto;}
+  #formulario-arriba .fa-label{font-size:.75rem;letter-spacing:2px;text-transform:uppercase;color:#a8865a;text-align:center;margin-bottom:8px;}
+  #formulario-arriba .fa-title{font-size:1.5rem;line-height:1.25;color:#1d2b36;text-align:center;margin:0 0 8px;}
+  #formulario-arriba .fa-sub{font-size:.95rem;color:#4a5560;text-align:center;margin:0 0 18px;}
+  .fa-link{display:inline-block;margin-top:12px;color:#fff;text-decoration:underline;font-size:.92rem;opacity:.9;}
+</style>
+<script>(function(){
+  var n=0;
+  function mover(){
+    var f=document.querySelector('[id^="form-"].c-form');
+    var hero=document.querySelector('section.hero');
+    if(!f||!hero){ if(++n<40) setTimeout(mover,250); return; }
+    if(document.getElementById('formulario-arriba')) return;
+    var s=document.createElement('section');
+    s.id='formulario-arriba';
+    s.innerHTML='<div class="fa-wrap"><div class="fa-label">Valoraci&oacute;n de implantes</div>'+
+      '<h2 class="fa-title">Cu&eacute;ntanos tu caso y te contactamos</h2>'+
+      '<p class="fa-sub">Responde estas preguntas para preparar tu valoraci&oacute;n. Si prefieres, escr&iacute;benos por WhatsApp.</p></div>';
+    s.querySelector('.fa-wrap').appendChild(f);
+    hero.parentNode.insertBefore(s,hero.nextSibling);
+    var btn=hero.querySelector('.cta-btn');
+    if(btn&&!hero.querySelector('.fa-link')){
+      var a=document.createElement('a');
+      a.href='#formulario-arriba'; a.className='fa-link'; a.textContent='o déjanos tus datos y te contactamos';
+      btn.insertAdjacentElement('afterend',a);
+    }
+  }
+  if(document.readyState==='complete') setTimeout(mover,300);
+  else window.addEventListener('load',function(){ setTimeout(mover,300); });
+})();</script>`;
+  html = html.includes('</body>') ? html.replace('</body>', `${FORMULARIO_ARRIBA}</body>`) : html + FORMULARIO_ARRIBA;
+
   // La página de GHL no trae <title>. Google Ads evalúa la experiencia de la
   // página de destino y un documento sin título es una señal negativa; además
   // el navegador muestra la URL cruda en la pestaña. Se inyecta uno solo si
