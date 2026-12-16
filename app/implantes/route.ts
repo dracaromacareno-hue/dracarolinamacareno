@@ -190,10 +190,18 @@ export async function GET() {
     }
     setTimeout(revisar,2000);
   }
+  // 16-dic-2026: hay que esperar a que Nuxt termine de montar el formulario antes de moverlo.
+  // Si se mueve antes, Vue no encuentra el nodo donde lo esperaba, monta OTRO formulario en el
+  // sitio original (abajo) y el de arriba queda muerto: las listas no abren, el teléfono no
+  // tiene bandera y no envía. Pasaba o no según lo rápido que cargara la página (en la prueba
+  // de la mañana funcionó; en la de la tarde, no). La señal de que ya está montado es la
+  // lista de países del campo de teléfono, que solo existe en el formulario vivo.
+  function montado(f){ return !!f.querySelector('.iti__flag,[class*="flag"]'); }
   function mover(){
-    var f=document.querySelector('[id^="form-"].c-form');
+    var fs=[].slice.call(document.querySelectorAll('[id^="form-"].c-form'));
+    var f=fs.filter(montado)[0];
     var hero=document.querySelector('section.hero');
-    if(!f||!hero){ if(++n<40) setTimeout(mover,250); return; }
+    if(!f||!hero){ if(++n<80) setTimeout(mover,250); return; }
     if(document.getElementById('formulario-arriba')) return;
     var s=document.createElement('section');
     s.id='formulario-arriba';
