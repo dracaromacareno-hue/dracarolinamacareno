@@ -169,6 +169,27 @@ export async function GET() {
 </style>
 <script>(function(){
   var n=0;
+  // 16-dic-2026: mover el formulario deja trabada la verificación anti-bots invisible de
+  // Cloudflare (Turnstile) que trae el formulario de GHL: nunca genera su token, y el primer
+  // clic en «Solicitar mi evaluación» solo arranca la verificación en vez de enviar. Hay que
+  // hacer clic dos veces. Probado en la página original de GHL: sin mover, el token aparece
+  // solo en segundos; moviendo el nodo, no aparece; moviendo y llamando turnstile.reset(),
+  // aparece. Por eso, después de mover, se reinicia la verificación si a los 2 s no hay token
+  // (hasta 3 intentos). Si Cloudflare no está, no hace nada y el formulario queda como antes.
+  function rearmarVerificacion(f){
+    var intentos=0;
+    function revisar(){
+      var t=f.querySelector('[name="cf-turnstile-response"]');
+      if(t&&t.value) return;
+      var c=f.querySelector('[id^="cf-turnstile"]');
+      if(c&&window.turnstile&&intentos<3){
+        intentos++;
+        try{ window.turnstile.reset(c); }catch(e){}
+        setTimeout(revisar,8000);
+      } else if(intentos<3){ intentos++; setTimeout(revisar,2000); }
+    }
+    setTimeout(revisar,2000);
+  }
   function mover(){
     var f=document.querySelector('[id^="form-"].c-form');
     var hero=document.querySelector('section.hero');
@@ -181,6 +202,7 @@ export async function GET() {
       '<p class="fa-sub">Responde estas preguntas para preparar tu valoraci&oacute;n. Si prefieres, escr&iacute;benos por WhatsApp.</p></div>';
     s.querySelector('.fa-wrap').appendChild(f);
     hero.parentNode.insertBefore(s,hero.nextSibling);
+    rearmarVerificacion(f);
     var btn=hero.querySelector('.cta-btn');
     if(btn&&!hero.querySelector('.fa-link')){
       var a=document.createElement('a');
