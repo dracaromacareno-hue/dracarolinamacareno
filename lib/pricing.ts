@@ -65,10 +65,16 @@ export const PROCEDURES: Procedure[] = [
       en: 'Single dental implant (titanium or zirconia + crown)',
     },
     shortPitch: {
-      es: 'Implante Straumann / Neodent / DioImplant + corona definitiva incluida. Desde $1,500. El valor exacto depende del análisis clínico (estado del hueso), del sistema de implante y del material de la corona.',
-      en: 'Straumann / Neodent / DioImplant implant + final crown included. From $1,500. The exact figure depends on the clinical assessment (bone condition), the implant system and the crown material.',
+      es: 'Implante Straumann / Neodent / DioImplant + corona definitiva incluida. Desde $5.500.000 COP (unos USD 1.750). El valor exacto depende del análisis clínico (estado del hueso), del sistema de implante y del material de la corona.',
+      en: 'Straumann / Neodent / DioImplant implant + final crown included. From COP $5,500,000 (about USD 1,750). The exact figure depends on the clinical assessment (bone condition), the implant system and the crown material.',
     },
     /*
+     * 17-dic-2026: el piso pasa a COP $5.500.000 (implante con su corona), dicho
+     * por la dueña: «un solo implante con la corona está desde 5.500.000». En USD
+     * se publica «desde 1,750», al dólar de casas de cambio ($3.150, 10-nov), el
+     * mismo que usa el formulario de GHL de /implantes. Se quita el techo de
+     * $2,100 (medellinDesde) por la regla de «desde». Lo de abajo es historia.
+     *
      * 6-ago-2026: el piso sube de $1,200 a $1,500, confirmado por la dueña.
      *
      * El precio real del caso estándar es COP $6.000.000: COP $3.000.000 el
@@ -106,12 +112,14 @@ export const PROCEDURES: Procedure[] = [
      * titanio y $1,200 zirconio, también mal, y el mínimo quedaba por debajo
      * del propio rango publicado.
      */
+    medellinDesde: true,
     prices: {
       // Techo $2,100: el caso de implante de ZIRCONIO (COP $3.500.000) más
       // corona de zirconio sobre implante (COP $3.000.000) suma COP $6.500.000,
       // que a TRM 3.100 son ~$2,097. Con el techo anterior de $2,000 ese caso
       // se salía del rango publicado.
-      medellin: { min: 1500, max: 2100 },
+      // 17-dic-2026: piso 1750 (COP $5.500.000); el techo ya no se muestra.
+      medellin: { min: 1750, max: 2100 },
       usa: { min: 3500, max: 6000 },
       canada: { min: 2200, max: 4400 },
       panama: { min: 1500, max: 2500 },

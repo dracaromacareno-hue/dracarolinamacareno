@@ -206,7 +206,7 @@ const HONEST_ES = {
     { label: 'Carilla cerámica (unidad)', pa: '$500 a $900', med: '$2.500.000 COP (unos $806 USD)' },
     { label: 'Arco de 10 carillas', pa: '$5.000 a $9.000', med: 'desde $4.800 en resina de laboratorio, desde $6.500 en cerámica' },
     { label: 'Corona de zirconio o porcelana', pa: '$700 a $1.200', med: 'desde $700' },
-    { label: 'Implante unitario con corona', pa: '$1.500 a $2.500', med: '$1.500 a $2.100' },
+    { label: 'Implante unitario con corona', pa: '$1.500 a $2.500', med: 'desde $1.750' },
   ],
   smallVerdict:
     'En estética estamos en el mismo rango, y en una carilla suelta Panamá puede salir más barato. En un implante unitario la diferencia ronda los $300. Nada de eso paga tiquete, hotel y días fuera del trabajo.',
@@ -238,7 +238,7 @@ const HONEST_EN = {
     { label: 'Ceramic veneer (per unit)', pa: '$500 to $900', med: '2,500,000 COP (about $806 USD)' },
     { label: 'Arch of 10 veneers', pa: '$5,000 to $9,000', med: 'from $4,800 in lab-made composite, from $6,500 in ceramic' },
     { label: 'Zirconia or porcelain crown', pa: '$700 to $1,200', med: 'from $700' },
-    { label: 'Single implant with crown', pa: '$1,500 to $2,500', med: '$1,500 to $2,100' },
+    { label: 'Single implant with crown', pa: '$1,500 to $2,500', med: 'from $1,750' },
   ],
   smallVerdict:
     'On cosmetic work we are in the same range, and on a single veneer Panama can come out cheaper. On a single implant the gap is around $300. None of that pays for airfare, hotel and days away from work.',
